@@ -14,17 +14,102 @@ I build software around real business problems, with a focus on reliable APIs, d
 
 </div>
 
-## About me
+<h2 align="center">👨‍💻 About Me</h2>
 
-I am a software engineering student focused on **Java backend development, distributed systems and applied Generative AI**. My projects explore the engineering decisions behind software: how to prevent conflicting database updates, model business workflows, coordinate services through events and retrieve useful context for language models.
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <ul>
+        <li>☕ Java backend developer focused on <b>Spring Boot</b> and REST APIs.</li>
+        <li>🏗️ Building modular backends, microservices and event-driven systems.</li>
+        <li>🔐 Working with Spring Security, JWT, JPA and transactional business logic.</li>
+        <li>🗄️ Exploring relational, graph and vector databases.</li>
+        <li>🤖 Building GenAI applications with LangChain4j, Gemini and RAG.</li>
+        <li>🐳 Containerizing applications with Docker and Docker Compose.</li>
+        <li>☁️ Currently learning AWS EC2 deployment and automated CI/CD.</li>
+        <li>📚 Strengthening system design, design patterns and distributed systems fundamentals.</li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Developer coding animation" />
+    </td>
+  </tr>
+</table>
 
-- **Backend:** Java 21, Spring Boot, REST APIs, Spring Security, JPA and PostgreSQL.
-- **Distributed systems:** Microservices, API gateways, Kafka, OpenFeign and database-per-service architecture.
-- **Applied AI:** Retrieval-Augmented Generation (RAG), embeddings, semantic search and long-term memory.
-- **Software delivery:** Docker, Docker Compose and Maven; currently working toward automated deployment with GitHub Actions and AWS EC2.
-- **Engineering interests:** System design, design patterns, transactions, concurrency, reliability and maintainability.
+---
 
-## Featured engineering projects
+<h2 align="center">🛠️ My Technical Stack</h2>
+
+### ☕ Core Focus · Java & Spring Ecosystem
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&perline=4" alt="Java, Spring, Maven and Hibernate" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/REST_APIs-0891B2?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT-181717?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+</p>
+
+### 🏗️ Microservices & Distributed Systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kafka,spring" alt="Kafka and Spring Cloud" />
+  <br/>
+  <img src="https://img.shields.io/badge/Spring_Cloud_Gateway-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud Gateway" />
+  <img src="https://img.shields.io/badge/OpenFeign-164E63?style=flat-square" alt="OpenFeign" />
+  <img src="https://img.shields.io/badge/Event_Driven_Architecture-231F20?style=flat-square&logo=apachekafka" alt="Event-driven architecture" />
+</p>
+
+### 🗄️ Databases & Persistence
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+  <img src="https://cdn.simpleicons.org/neo4j/4581C3" width="46" height="46" alt="Neo4j" />
+  <br/>
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway" />
+  <img src="https://img.shields.io/badge/SQL-164E63?style=flat-square" alt="SQL" />
+</p>
+
+### 🤖 Generative AI & Applied Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" />
+  <img src="https://cdn.simpleicons.org/googlegemini/4285F4" width="46" height="46" alt="Google Gemini" />
+  <br/>
+  <img src="https://img.shields.io/badge/LangChain4j-164E63?style=flat-square" alt="LangChain4j" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Vector_Search-0891B2?style=flat-square" alt="Vector search" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Ollama-181717?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+</p>
+
+### 🐳 Development, Containerization & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,idea,kubernetes" alt="Docker, Git, GitHub, Postman, IntelliJ IDEA, Kubernetes" />
+</p>
+<p>Docker Compose · Maven · Jib · Kubernetes fundamentals</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,githubactions" alt="AWS and GitHub Actions" />
+  <br/><i>Currently learning: AWS EC2 and automated CI/CD pipelines.</i>
+</p>
+
+<details>
+  <summary>🎨 Additional frontend familiarity</summary>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" />
+  <p>Additional project experience with JavaScript, TypeScript, React and Node.js. My primary focus remains Java backend engineering.</p>
+</details>
+
+---
+
+## 🚀 Featured Engineering Projects
 
 ### 01 / [Hotel Booking App](https://github.com/swapnanilC/Hotel-Booking-App)
 
@@ -88,7 +173,7 @@ An IoT-enabled water-quality monitoring platform with ESP32 pH sensor ingestion,
 
 [Repository →](https://github.com/swapnanilC/Arogya-Jal)
 
-## More projects
+## 🧩 More Projects
 
 | Project | What it explores | Technologies |
 | :--- | :--- | :--- |
@@ -97,19 +182,7 @@ An IoT-enabled water-quality monitoring platform with ESP32 pH sensor ingestion,
 | [Churn Prediction](https://github.com/swapnanilC/CHURN-PREDICTION) | Predictive modeling for customer churn | Python, saved model and preprocessing artifacts |
 | [COS THETA](https://github.com/swapnanilC/COS-THETA) | Responsive website for a music band | HTML, CSS, JavaScript |
 
-## Technical toolkit
-
-<table>
-<tr><td><b>Languages</b></td><td><img alt="Java, Python, JavaScript, TypeScript" src="https://skillicons.dev/icons?i=java,py,js,ts" /></td></tr>
-<tr><td><b>Backend &amp; APIs</b></td><td><img alt="Spring, Maven, Node.js, Express" src="https://skillicons.dev/icons?i=spring,maven,nodejs,express" /> <br/>Spring Security · JPA/Hibernate · OpenFeign · REST · JWT · Swagger</td></tr>
-<tr><td><b>Data &amp; messaging</b></td><td><img alt="PostgreSQL, Kafka, Supabase" src="https://skillicons.dev/icons?i=postgres,kafka,supabase" /> <br/>Neo4j · pgvector · SQL · Flyway</td></tr>
-<tr><td><b>AI &amp; machine learning</b></td><td>Google Gemini · LangChain4j · LangChain · RAG · FAISS · Ollama · NumPy · Pandas · Streamlit</td></tr>
-<tr><td><b>Frontend</b></td><td><img alt="React, HTML, CSS, Tailwind" src="https://skillicons.dev/icons?i=react,html,css,tailwind" /></td></tr>
-<tr><td><b>Development &amp; delivery</b></td><td><img alt="Docker, Git, GitHub, Postman, IntelliJ IDEA" src="https://skillicons.dev/icons?i=docker,git,github,postman,idea" /> <br/>Docker Compose · Jib · Kubernetes fundamentals</td></tr>
-<tr><td><b>Currently exploring</b></td><td><img alt="AWS, GitHub Actions, Kubernetes" src="https://skillicons.dev/icons?i=aws,githubactions,kubernetes" /> <br/>Cloud deployment · CI/CD · Observability · Distributed system design</td></tr>
-</table>
-
-## Engineering concepts in practice
+## ⚙️ Engineering Concepts in Practice
 
 | Concept | Where I apply it |
 | :--- | :--- |
@@ -122,29 +195,7 @@ An IoT-enabled water-quality monitoring platform with ESP32 pH sensor ingestion,
 | Semantic retrieval & contextual generation | RAG, pgvector and long-term AI memory |
 | Containerization & orchestration | Docker Compose, Jib and Kubernetes manifests |
 
-## What I am building toward
-
-```text
-Reliable backend engineering
-    ├── Clean architecture, design patterns and data integrity
-    ├── Microservices, asynchronous messaging and system design
-    ├── Cloud delivery, CI/CD, testing and observability
-    └── Practical GenAI systems with retrieval and memory
-```
-
-My current goal is to take applications beyond local development by improving automated testing, deployment, monitoring and operational reliability.
-
-## GitHub activity
-
-<div align="center">
-
-<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=swapnanilC&theme=github-dark-blue&hide_border=true" width="72%" />
-
-<img alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=swapnanilC&bg_color=0d1117&color=94a3b8&line=22d3ee&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
-## Let's connect
+## 🤝 Let's Connect
 
 I'm interested in collaborating on backend engineering, distributed systems and practical AI applications, and open to conversations about software engineering opportunities.
 
@@ -152,7 +203,23 @@ I'm interested in collaborating on backend engineering, distributed systems and 
 
 [![GitHub](https://img.shields.io/badge/GitHub-swapnanilC-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swapnanilC)
 
-*Build with purpose. Understand the system. Keep improving it.*
+</div>
+
+---
+
+<h2 align="center">🌱 Currently Learning & What's Next</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1800&color=22D3EE&center=true&vCenter=true&width=700&height=65&lines=Deepening+Java+%26+Spring+Boot;Mastering+Microservices+%26+System+Design;Exploring+Kafka+%26+Distributed+Systems;Learning+AWS+EC2+%26+Automated+CI%2FCD;Building+Smarter+RAG+Applications;Something+New+Is+Always+In+The+Works..." alt="Animated learning roadmap: Java, Spring Boot, system design, Kafka, AWS, CI/CD and RAG" />
+</p>
+
+<p align="center">
+  ☕ Deepening backend expertise &nbsp;·&nbsp; ☁️ Exploring cloud delivery &nbsp;·&nbsp; 🧠 Building intelligent systems
+</p>
+
+<div align="center">
+
+*Always learning. Always building. Always looking for the next problem to solve.*
 
 <img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:0D1117,50:164E63,100:0891B2" />
 
