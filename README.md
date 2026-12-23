@@ -14,6 +14,26 @@ I build software around real business problems, with a focus on reliable APIs, d
 
 </div>
 
+---
+
+<h2 align="center">📖 The Book of Swapnanil — Interactive 3D Portfolio</h2>
+
+<div align="center">
+
+<a href="https://github.com/swapnanilC/Book-of-Swapnanil">
+  <img width="100%" alt="The Book of Swapnanil — An interactive 3D portfolio" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:1C100B,50:4B3020,100:9A744B&text=THE%20BOOK%20OF%20SWAPNANIL&fontColor=F3E7D0&fontSize=30&fontAlignY=42&desc=The%20Story%20of%20a%20Curious%20Mind%20%E2%80%A2%20An%20Interactive%203D%20Portfolio&descSize=14&descAlignY=68" />
+</a>
+
+**A portfolio, told like a book.** Explore my journey through an interactive 3D book featuring my projects, technical skills, experience, achievements and interests.
+
+[📚 Explore the portfolio source code](https://github.com/swapnanilC/Book-of-Swapnanil)
+
+*The live portfolio link can be added here once the site is deployed.*
+
+</div>
+
+---
+
 <h2 align="center">👨‍💻 About Me</h2>
 
 <table>
