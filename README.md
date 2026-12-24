@@ -28,7 +28,7 @@ I build software around real business problems, with a focus on reliable APIs, d
 
 [📚 Explore the portfolio source code](https://github.com/swapnanilC/Book-of-Swapnanil)
 
-*The live portfolio link can be added here once the site is deployed.*
+
 
 </div>
 
